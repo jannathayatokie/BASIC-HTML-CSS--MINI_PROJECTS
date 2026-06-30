@@ -1,0 +1,32 @@
+body{
+    background-color: #80c6df;
+}
+
+.profile-info{
+    width: 70%;
+    height: 5%;
+    background-color: #b26969;
+    padding: 10px;
+    border: 10px solid #d37f7f; ;
+    border-radius:80px;
+    /* box-shadow:inset 10px 4px 3px 10px rgba(220, 141, 141, 0.812); */
+    margin: 30px ;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+    text-align: center;
+    right: 0px;
+    color: #ffa2a2;
+    
+} 
+
+h1  {
+    
+    position: relative;
+    /* right: 90px; */
+    text-align: center;
+    text-decoration: underline;
+    color: #b26969;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
